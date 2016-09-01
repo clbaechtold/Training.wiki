@@ -3,7 +3,7 @@ This wiki includes on-boarding training (completed and in progress) beginning Au
 All training is free and/or can be audited at no cost.  Links are provided where available.
 
 #### Training Opportunities
-###### List updated as of 8/31/2016
+###### List updated as of 9/1/2016
 
 - [x] [Explore Data Science](http://explore-data-science.thisismetis.com/about), developed by Booz Allen Hamilton
 - [x] Visualizing Data with [Tableau](http://www.tableau.com/)
