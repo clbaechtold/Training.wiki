@@ -23,7 +23,7 @@ All training is free and/or can be audited at no cost.  Links are provided where
 - [ ] Statistical Thinking for Data Science and Analytics via [Columbia University](https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info)
 - [ ] Using SQL/R Together
 - [ ] Using the dplyr package in R
-- [ ] Using RServe in Tableau
+- [x] Using RServe in Tableau
 
 [MASON Training]: https://boozallen-my.sharepoint.com/personal/583186_bah_com/train/_layouts/15/start.aspx#/SitePages/Home.aspx
 [Blacksands]: https://github.com/booz-allen-hamilton/Blacksands/wiki/Training
