@@ -21,7 +21,7 @@ All training is free and/or can be audited at no cost.  Links are provided where
 - [x] Visualizing Data with Tableau [INTERNAL BAH TRAINING](https://bah.learn.taleo.net/learncenter.asp?sessionid=3-E1B76E32-214E-4E15-A241-215E5B6D3AE6&id=178409&CookieTest=CookiesAllowed)
 - [ ] Automate Repetitive or Complex Tasks with [VBA in Excel](https://www.udemy.com/excel-vba-course/)
 - [ ] Statistical Thinking for Data Science and Analytics via [Columbia University](https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info)
-- [ ] Using SQL/R Together
+- [x] Using SQL/R Together
 - [ ] Using the dplyr package in R
 - [x] Using RServe in Tableau
 
