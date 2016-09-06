@@ -15,7 +15,7 @@ All training is free and/or can be audited at no cost.  Links are provided where
 - [x] Learn [Microsoft Access 2016](http://www.gcflearnfree.org/access2016/)
 - [x] Programming in Python for Data Science via [DataCamp](https://campus.datacamp.com/courses/intro-to-python-for-data-science/chapter-1-python-basics?ex=1)
 - [x] [Linear Programming with Excel Solver](https://www.youtube.com/watch?v=RicajFzoenk) (note: there many online tutorials for how to use Excel Solver for Linear Programming Models)
-- [ ] Programming in [R](https://courses.edx.org/courses/course-v1:Microsoft+DAT209x+5T2016/info) for Data Science
+- [x] Programming in [R](https://courses.edx.org/courses/course-v1:Microsoft+DAT209x+5T2016/info) for Data Science
 - [ ] Pig
 - [x] [Markdown Tutorial](http://www.markdowntutorial.com/)
 - [x] Visualizing Data with Tableau [INTERNAL BAH TRAINING](https://bah.learn.taleo.net/learncenter.asp?sessionid=3-E1B76E32-214E-4E15-A241-215E5B6D3AE6&id=178409&CookieTest=CookiesAllowed)
