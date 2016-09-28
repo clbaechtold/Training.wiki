@@ -26,7 +26,7 @@ All training is free and/or can be audited at no cost.  Links are provided where
 - [x] Using RServe in Tableau
 - [x] Introducing Cloud Computing (Data Science Mathematics Specialization) [INTERNAL BAH TRAINING]
 - [x] Cloud Computing Basics (Data Science Mathematics Specialization) [INTERNAL BAH TRAINING]
-- [x] Contracting Basics [INTERNAL BAH TRAINING]
+- [x] Contract Basics [INTERNAL BAH TRAINING]
 - [x] Introduction to Government Consulting [INTERNAL BAH TRAINING]
 
 
