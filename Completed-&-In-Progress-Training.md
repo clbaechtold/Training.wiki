@@ -28,9 +28,9 @@ All training is free and/or can be audited at no cost.  Links are provided where
 - [x] Cloud Computing Basics (Data Science Mathematics Specialization) [INTERNAL BAH TRAINING]
 - [x] Contract Basics [INTERNAL BAH TRAINING]
 - [x] Introduction to Government Consulting [INTERNAL BAH TRAINING]
-- [x] [R Shiny] (http://shiny.rstudio.com/)
-- [x] [Python API] (https://www.dataquest.io/blog/python-api-tutorial/)
-- [x] [CodeAcademy Learn Java] (https://www.codecademy.com/learn/learn-java)
+- [x] [R Shiny](http://shiny.rstudio.com/)
+- [x] [Python API](https://www.dataquest.io/blog/python-api-tutorial/)
+- [x] [CodeAcademy Learn Java](https://www.codecademy.com/learn/learn-java)
 
 
 [MASON Training]: https://boozallen-my.sharepoint.com/personal/583186_bah_com/train/_layouts/15/start.aspx#/SitePages/Home.aspx
