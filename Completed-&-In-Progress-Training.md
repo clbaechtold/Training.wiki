@@ -29,7 +29,7 @@ All training is free and/or can be audited at no cost.  Links are provided where
 - [x] Contract Basics [INTERNAL BAH TRAINING]
 - [x] Introduction to Government Consulting [INTERNAL BAH TRAINING]
 - [x] [R Shiny](http://shiny.rstudio.com/)
-- [x] [Python API](https://www.dataquest.io/blog/python-api-tutorial/) using <requests> library
+- [x] [Python API](https://www.dataquest.io/blog/python-api-tutorial/) using `requests` library
 - [x] [CodeAcademy Learn Java](https://www.codecademy.com/learn/learn-java)
 
 
